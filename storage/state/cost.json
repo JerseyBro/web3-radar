@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "month": "2026-12",
-  "estimated_cost_usd": 0.028464,
-  "calls": 119,
-  "input_tokens": 120970,
-  "output_tokens": 37609,
+  "estimated_cost_usd": 0.030234,
+  "calls": 123,
+  "input_tokens": 124896,
+  "output_tokens": 41967,
   "last_model": "deepseek-chat"
 }
