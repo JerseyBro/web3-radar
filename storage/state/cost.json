@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "month": "2026-12",
-  "estimated_cost_usd": 0.041899,
-  "calls": 172,
-  "input_tokens": 162963,
+  "estimated_cost_usd": 0.042154,
+  "calls": 173,
+  "input_tokens": 163218,
   "output_tokens": 63592,
   "last_model": "gpt-5.6-luna"
 }
